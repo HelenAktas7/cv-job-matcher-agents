@@ -97,16 +97,3 @@ streamlit run app.py
 ```
 
 ---
-
-## ☁️ Streamlit Cloud Deploy
-
-1. Repoyu GitHub'a yükle.
-2. [Streamlit Community Cloud](https://share.streamlit.io/) üzerinden **Create app** diyerek bu repoyu ve `app.py` dosyasını seç.
-3. **Advanced settings → Secrets** bölümüne şu değişkenleri ekle:
-
-```toml
-GROQ_API_KEY = "gsk_senin_groq_api_anahtarin"
-GROQ_MODEL = "openai/gpt-oss-120b"
-```
-
-4. **Deploy** butonuna bas — birkaç dakika içinde canlıya çıkacaktır.

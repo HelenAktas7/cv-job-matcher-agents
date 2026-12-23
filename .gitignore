@@ -1,0 +1,23 @@
+# Gizli ortam değişkenleri (API anahtarları asla GitHub'a gitmemeli!)
+.env
+
+# Python sanal ortamları
+.venv/
+venv/
+env/
+
+# Python derleme ve önbellek dosyaları
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# IDE / Editör ayarları
+.vscode/
+.idea/
+*.swp
+
+# İşletim sistemi ve geçici dosyalar
+.DS_Store
+Thumbs.db
+*.log
